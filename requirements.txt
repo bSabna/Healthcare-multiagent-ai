@@ -1,0 +1,12 @@
+langchain
+langchain-groq
+langchain-core
+langchain-community
+langchain-text-splitters
+chromadb
+streamlit
+sentence-transformers
+pandas
+numpy
+python-dotenv
+reportlab
