@@ -1,0 +1,38 @@
+[
+  {
+    "timestamp": "2026-07-23T00:32:44.350081",
+    "claim_id": "CLM 2024-001",
+    "agent": "Cost Analysis Agent",
+    "confidence_score": 80.0,
+    "decision_output": "EXPECTED_RANGE: $300 - $1,000\nCOST_ASSESSMENT: Normal\nCOST_RISK_SCORE: 2/10\nREASONING: The patient's diagnosis is Type 2 Diabetes with an ICD code of E11.9, which has an expected cost range of $300-$1,000. The billed amount of $450 falls within this expected range. Considering the procedure was outpatient and the provider type is Primary Care, the cost seems reasonable. The average outpatient visit cost is $150-$500, and the billed amount is slightly above the average but still within the expected range for the condition. Therefore, the cost risk score is relatively low, indicating a normal cost assessment.",
+    "human_override": null,
+    "flagged_for_bias": false
+  },
+  {
+    "timestamp": "2026-07-23T00:32:46.032877",
+    "claim_id": "CLM 2024-001",
+    "agent": "Fraud Detection Agent",
+    "confidence_score": 80.0,
+    "decision_output": "FRAUD_INDICATORS_FOUND: No\nRED_FLAGS: None found\nFRAUD_RISK_SCORE: 2/10\nREASONING: The claim appears to be a standard outpatient visit for a patient with diabetes. The billed amount of $450 is not excessively high, and there are no obvious indicators of fraud such as duplicate claims, upcoding, or unbundling. The claim is within a reasonable time frame (15 days since the last claim), and the provider type matches the procedure. The patient's age and diagnosis code are also consistent with the procedure. The only potential concern is that the claim is relatively recent (15 days since the last claim), but without more information, this alone is not sufficient to raise significant red flags. Overall, the claim appears to be a legitimate medical service, and the fraud risk is low.",
+    "human_override": null,
+    "flagged_for_bias": false
+  },
+  {
+    "timestamp": "2026-07-23T00:32:47.395029",
+    "claim_id": "CLM 2024-001",
+    "agent": "Coding Validation Agent",
+    "confidence_score": 100.0,
+    "decision_output": "CODE_MATCH: Valid\nPROCEDURE_MATCH: Appropriate\nCODING_ACCURACY_SCORE: 10/10\nREASONING: The diagnosis description \"Diabetes\" matches the ICD-10 code E11.9, which is the code for Type 2 diabetes without complications. The procedure is an outpatient visit, which is an appropriate setting for managing diabetes. As a primary care provider is involved, this further supports the appropriateness of the procedure for this diagnosis. There are no coding errors or mismatches identified, resulting in a perfect coding accuracy score.",
+    "human_override": null,
+    "flagged_for_bias": false
+  },
+  {
+    "timestamp": "2026-07-23T00:32:48.569635",
+    "claim_id": "CLM 2024-001",
+    "agent": "Decision Agent",
+    "confidence_score": 80.0,
+    "decision_output": "FINAL_DECISION: APPROVE\nOVERALL_RISK_SCORE: 2/10\nPRIORITY: Low\nRECOMMENDED_ACTION: Process the claim for payment as it has been found to be valid and within expected cost ranges.\nSUMMARY: The claim has been thoroughly reviewed by the Cost Analysis, Fraud Detection, and Coding Validation agents, with all indicating low risk and no significant issues found. The billed amount is within the expected range for the diagnosis and procedure, and there are no indicators of fraud or coding errors. Therefore, the claim can be approved for payment without further review.",
+    "human_override": null,
+    "flagged_for_bias": false
+  }
+]

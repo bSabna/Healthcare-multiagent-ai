@@ -20,7 +20,7 @@ def run_coding_agent(claim: dict) -> dict:
         f"ICD-10 code {claim['icd_code']} {claim['diagnosis']}"
     )
 
-    prompt = f"""You are a Medical Coding Validation Agent for Cotiviti.
+    prompt = f"""You are a Medical Coding Validation Agent.
 
 KNOWLEDGE BASE CONTEXT:
 {context}
