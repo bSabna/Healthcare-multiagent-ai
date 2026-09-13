@@ -12,9 +12,9 @@ except:
 
 def run_cost_agent(claim: dict) -> dict:
     llm = ChatGroq(
-        model="llama-3.3-70b-versatile",
-        api_key=api_key
-    )
+    model="openai/gpt-oss-120b",   # or "openai/gpt-oss-20b" for faster/cheaper
+    api_key=api_key
+)
 
     # Get relevant context from RAG
     context = retrieve_context(

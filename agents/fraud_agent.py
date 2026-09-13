@@ -12,9 +12,9 @@ except:
 
 def run_fraud_agent(claim: dict) -> dict:
     llm = ChatGroq(
-        model="llama-3.3-70b-versatile",
-        api_key=api_key
-    )
+    model="openai/gpt-oss-120b",
+    api_key=api_key
+)
 
     context = retrieve_context("fraud indicators waste abuse billing")
 

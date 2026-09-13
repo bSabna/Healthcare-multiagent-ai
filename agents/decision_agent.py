@@ -13,9 +13,9 @@ except:
 def run_decision_agent(claim: dict, cost_result: dict, 
                         fraud_result: dict, coding_result: dict) -> dict:
     llm = ChatGroq(
-        model="llama-3.3-70b-versatile",
-        api_key=api_key
-    )
+    model="openai/gpt-oss-120b",
+    api_key=api_key
+)
 
     prompt = f"""You are the Final Decision Agent for Cotiviti's Claims Review System.
 

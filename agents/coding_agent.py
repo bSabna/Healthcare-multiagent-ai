@@ -12,9 +12,9 @@ except:
 
 def run_coding_agent(claim: dict) -> dict:
     llm = ChatGroq(
-        model="llama-3.3-70b-versatile",
-        api_key=api_key
-    )
+    model="openai/gpt-oss-120b",
+    api_key=api_key
+)
 
     context = retrieve_context(
         f"ICD-10 code {claim['icd_code']} {claim['diagnosis']}"
